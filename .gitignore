@@ -1,0 +1,27 @@
+# Java y archivos compilados
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Directorios de compilación
+out/
+bin/
+target/
+build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Sistema y registros
+.DS_Store
+Thumbs.db
+*.log
